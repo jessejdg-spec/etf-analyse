@@ -1,0 +1,64 @@
+name: Koersen ophalen en publiceren
+
+on:
+  schedule:
+    - cron: '23 5 * * 2-6' # dinsdag t/m zaterdag, 05:23 UTC: de slotkoersen van de vorige handelsdag
+  workflow_dispatch: # knop "Run workflow"
+  push:
+    branches: [main]
+
+permissions:
+  contents: write # versleuteld gegevensbestand bewaren
+  pages: write
+  id-token: write
+
+concurrency:
+  group: koersen
+  cancel-in-progress: false
+
+jobs:
+  bijwerken:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Rekentests
+        run: node --test tests/reken.test.mjs tests/backend.test.mjs
+      - name: Koersen ophalen en analyseren
+        id: ophalen
+        if: github.event_name != 'push' || hashFiles('data/koersen.json') == ''
+        continue-on-error: true # bij een storing blijft de pagina met de vorige gegevens beschikbaar
+        env:
+          ALPHAVANTAGE_KEY: ${{ secrets.ALPHAVANTAGE_KEY }}
+          TOEGANG_WACHTWOORD: ${{ secrets.TOEGANG_WACHTWOORD }}
+        run: node backend/ophalen.mjs
+      - name: Versleutelde gegevens bewaren
+        run: |
+          if [ -f data/koersen.json ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add data/koersen.json
+            git diff --cached --quiet || { git commit -m 'Koersen bijgewerkt'; git push; }
+          fi
+      - name: Site samenstellen
+        run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          if [ -f data/koersen.json ]; then cp data/koersen.json _site/data/; fi
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - name: Mislukt ophalen zichtbaar maken
+        if: steps.ophalen.outcome == 'failure'
+        run: |
+          echo '::error::Het ophalen van koersen is mislukt. Zie de stap "Koersen ophalen en analyseren".'
+          exit 1
