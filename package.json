@@ -1,0 +1,1 @@
+{ "name": "etf-analyse", "version": "1.0.0", "private": true, "type": "module", "scripts": { "build": "node build.mjs", "test": "node --test tests/reken.test.mjs tests/backend.test.mjs" }, "devDependencies": { "esbuild": "0.28.2" } }

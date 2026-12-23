@@ -1,0 +1,242 @@
+[
+  {
+    "replication": "fysiek",
+    "distribution": "acc",
+    "spread": null,
+    "top10": {
+      "v": 2470,
+      "src": "Vanguard factsheet, fund-docs.vanguard.com/FTSE_All-World_UCITS_ETF_USD_Accumulating_9679_CB_INT_EN.pdf",
+      "asOf": "2026-11-30"
+    },
+    "geo": {
+      "items": [
+        {
+          "name": "Verenigde Staten",
+          "w": 6290
+        },
+        {
+          "name": "Japan",
+          "w": 590
+        },
+        {
+          "name": "Verenigd Koninkrijk",
+          "w": 320
+        },
+        {
+          "name": "Taiwan",
+          "w": 310
+        },
+        {
+          "name": "Canada",
+          "w": 300
+        },
+        {
+          "name": "China",
+          "w": 230
+        },
+        {
+          "name": "Zwitserland",
+          "w": 210
+        },
+        {
+          "name": "Zuid-Korea",
+          "w": 210
+        },
+        {
+          "name": "Frankrijk",
+          "w": 200
+        },
+        {
+          "name": "India",
+          "w": 180
+        }
+      ],
+      "scheme": "",
+      "src": "Vanguard factsheet, fund-docs.vanguard.com/FTSE_All-World_UCITS_ETF_USD_Accumulating_9679_CB_INT_EN.pdf",
+      "asOf": "2026-11-30"
+    },
+    "sector": {
+      "items": [
+        {
+          "name": "Technologie",
+          "w": 3190
+        },
+        {
+          "name": "Financiële dienstverlening",
+          "w": 1540
+        },
+        {
+          "name": "Industrie",
+          "w": 1250
+        },
+        {
+          "name": "Duurzame consumptie",
+          "w": 1180
+        },
+        {
+          "name": "Gezondheidszorg",
+          "w": 900
+        },
+        {
+          "name": "Dagelijkse consumptie",
+          "w": 430
+        },
+        {
+          "name": "Energie",
+          "w": 430
+        },
+        {
+          "name": "Telecommunicatie",
+          "w": 310
+        },
+        {
+          "name": "Basismaterialen",
+          "w": 310
+        },
+        {
+          "name": "Nutsbedrijven",
+          "w": 280
+        },
+        {
+          "name": "Vastgoed",
+          "w": 180
+        }
+      ],
+      "scheme": "ICB",
+      "src": "Vanguard factsheet, fund-docs.vanguard.com/FTSE_All-World_UCITS_ETF_USD_Accumulating_9679_CB_INT_EN.pdf",
+      "asOf": "2026-11-30"
+    },
+    "id": "vwce",
+    "isin": "IE00BK5BQT80",
+    "name": "Vanguard FTSE All-World UCITS ETF (USD) Acc",
+    "symbol": "VWCE.DEX",
+    "index": "FTSE All-World",
+    "ter": {
+      "v": 14,
+      "src": "Vanguard factsheet, fund-docs.vanguard.com/FTSE_All-World_UCITS_ETF_USD_Accumulating_9679_CB_INT_EN.pdf",
+      "asOf": "2026-11-30"
+    },
+    "size": {
+      "v": 90753,
+      "cur": "USD",
+      "src": "Vanguard factsheet, fund-docs.vanguard.com/FTSE_All-World_UCITS_ETF_USD_Accumulating_9679_CB_INT_EN.pdf",
+      "asOf": "2026-11-30"
+    },
+    "td": {
+      "v": 0,
+      "period": "5 jaar, in dollars",
+      "src": "Vanguard factsheet, fund-docs.vanguard.com/FTSE_All-World_UCITS_ETF_USD_Accumulating_9679_CB_INT_EN.pdf",
+      "asOf": "2026-11-30"
+    }
+  },
+  {
+    "replication": "fysiek",
+    "distribution": "acc",
+    "spread": null,
+    "top10": null,
+    "geo": null,
+    "sector": {
+      "items": [
+        {
+          "name": "Informatietechnologie",
+          "w": 2870
+        },
+        {
+          "name": "Financiële dienstverlening",
+          "w": 1581
+        },
+        {
+          "name": "Industrie",
+          "w": 1092
+        },
+        {
+          "name": "Gezondheidszorg",
+          "w": 1029
+        },
+        {
+          "name": "Duurzame consumptie",
+          "w": 922
+        },
+        {
+          "name": "Communicatie",
+          "w": 797
+        },
+        {
+          "name": "Dagelijkse consumptie",
+          "w": 548
+        },
+        {
+          "name": "Energie",
+          "w": 406
+        },
+        {
+          "name": "Materialen",
+          "w": 308
+        },
+        {
+          "name": "Nutsbedrijven",
+          "w": 258
+        }
+      ],
+      "scheme": "GICS",
+      "src": "iShares productpagina, blackrock.com/lu/individual/products/251882",
+      "asOf": "2026-12-18"
+    },
+    "id": "eunl",
+    "isin": "IE00B4L5Y983",
+    "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
+    "symbol": "EUNL.DEX",
+    "index": "MSCI World",
+    "ter": {
+      "v": 20,
+      "src": "iShares productpagina, blackrock.com/lu/individual/products/251882",
+      "asOf": "2026-12-22"
+    },
+    "size": {
+      "v": 145064,
+      "cur": "USD",
+      "src": "iShares productpagina, blackrock.com/lu/individual/products/251882",
+      "asOf": "2026-12-21"
+    },
+    "td": {
+      "v": 7,
+      "period": "kalenderjaar 2025, in dollars",
+      "src": "iShares productpagina, blackrock.com/lu/individual/products/251882",
+      "asOf": "2025-12-31"
+    }
+  },
+  {
+    "replication": "fysiek",
+    "distribution": "acc",
+    "spread": null,
+    "top10": {
+      "v": 3161,
+      "src": "iShares factsheet, blackrock.com, eimi-ishares-core-msci-em-imi-ucits-etf-fund-fact-sheet-en-lm.pdf",
+      "asOf": "2026-11-30"
+    },
+    "geo": null,
+    "sector": null,
+    "id": "is3n",
+    "isin": "IE00BKM4GZ66",
+    "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
+    "symbol": "IS3N.DEX",
+    "index": "MSCI Emerging Markets IMI",
+    "ter": {
+      "v": 18,
+      "src": "iShares factsheet, blackrock.com, eimi-ishares-core-msci-em-imi-ucits-etf-fund-fact-sheet-en-lm.pdf",
+      "asOf": "2026-11-30"
+    },
+    "size": {
+      "v": 42459,
+      "cur": "USD",
+      "src": "iShares factsheet, blackrock.com, eimi-ishares-core-msci-em-imi-ucits-etf-fund-fact-sheet-en-lm.pdf",
+      "asOf": "2026-11-30"
+    },
+    "td": {
+      "v": 5,
+      "period": "5 jaar, in dollars",
+      "src": "iShares factsheet, blackrock.com, eimi-ishares-core-msci-em-imi-ucits-etf-fund-fact-sheet-en-lm.pdf",
+      "asOf": "2026-11-30"
+    }
+  }
+]
